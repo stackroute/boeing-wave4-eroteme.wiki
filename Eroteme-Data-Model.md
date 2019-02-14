@@ -1,47 +1,49 @@
-    Question{
-	question: string,
-	answers:[
-			{
-			    answer:string,
-				comments:[
-						    {
-							    comment:string,
-								timestamp:long,
-								likes:integer,
-								replies:[
-											{
-												reply:string,
-												likes:integer,
-												timestamp:long
-										    }
-										],
-							}
-						],
-				upvotes:integer,
-				views:integer,
-				timestamp:long,
-				username:string
-				userprofilepic:string
+```
+Question{
+question: string,
+answers:[
+	  {
+	   answer:string,
+	   comments:[
+		     {
+			comment:string,
+			timestamp:long,
+			likes:integer,
+			replies:[
+				 {
+				   reply:string,
+				   likes:integer,
+				   timestamp:long
+				 }
+				],
+		     }
+		    ],
+	   upvotes:integer,
+	   views:integer,
+	   timestamp:long,
+	   username:string
+	   userprofilepic:string
 			}
 			],
-	upvotes:integer
-	timestamp:long
-	downvote:integer,
-	description:string
-	comments:[
-				{
-				comment:string,
-				timestamp:long,
-				likes:integer,
-				replies:[
-							{
-								reply:string,
-								likes:integer,
-								timestamp:long
-							}
-						],
-				}
-			],
-	username:string,
-	userprofilepic:string
+upvotes:integer
+timestamp:long
+downvote:integer,
+description:string
+comments:[
+	  {
+	   comment:string,
+	   timestamp:long,
+	   likes:integer,
+	   replies:[
+		    {
+		    reply:string,
+		    likes:integer,
+		    timestamp:long
+		    }
+		   ],
+	  }
+	],
+username:string,
+userprofilepic:string
 }
+```
