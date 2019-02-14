@@ -13,16 +13,30 @@ answers:[
 				 {
 				   reply:string,
 				   likes:integer,
-				   timestamp:long
+				   timestamp:long,
+                                   user:{
+                                        firstname:string,
+                                        emailaddress:string,
+                                        imageurl:string
+                                        }
 				 }
 				],
+                        user:{
+                             firstname:string,
+                             emailaddress:string,
+                             imageurl:string
+                             }
 		     }
 		    ],
 	   upvotes:integer,
 	   views:integer,
 	   timestamp:long,
-	   username:string
-	   userprofilepic:string
+           user:{
+                firstname:string,
+                emailaddress:string,
+                imageurl:string
+                }
+
 			}
 			],
 upvotes:integer
@@ -43,7 +57,10 @@ comments:[
 		   ],
 	  }
 	],
-username:string,
-userprofilepic:string
+user:{
+     firstname:string,
+     emailaddress:string,
+     imageurl:string
+     }
 }
 ```
