@@ -1,2 +1,1 @@
-<h1>Recommendation Ontology</h1>
-<img src="https://drive.google.com/file/d/1uYZKDXyGKas8jq1XXVbb8GBnLz9N252d/view?usp=sharing">
+![Recommendation Ontology](https://github.com/amit-s-k/html-demo/blob/master/Recommendation_ontology.png?raw=true)
