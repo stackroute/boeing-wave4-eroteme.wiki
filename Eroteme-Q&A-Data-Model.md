@@ -1,0 +1,67 @@
+```
+Question{
+question: string,
+answers:[
+	  {
+	   answer:string,
+           accepted:boolean,
+	   comments:[
+		     {
+			comment:string,
+			timestamp:long,
+			likes:integer,
+			replies:[
+				 {
+				   reply:string,
+				   likes:integer,
+				   timestamp:long,
+                                   user:{
+                                        firstname:string,
+                                        emailaddress:string,
+                                        imageurl:string
+                                        }
+				 }
+				],
+                        user:{
+                             firstname:string,
+                             emailaddress:string,
+                             imageurl:string
+                             }
+		     }
+		    ],
+	   upvotes:integer,
+	   views:integer,
+	   timestamp:long,
+           user:{
+                firstname:string,
+                emailaddress:string,
+                imageurl:string
+                }
+
+			}
+			],
+upvotes:integer
+timestamp:long
+downvote:integer,
+description:string
+comments:[
+	  {
+	   comment:string,
+	   timestamp:long,
+	   likes:integer,
+	   replies:[
+		    {
+		    reply:string,
+		    likes:integer,
+		    timestamp:long
+		    }
+		   ],
+	  }
+	],
+user:{
+     firstname:string,
+     emailaddress:string,
+     imageurl:string
+     }
+}
+```
