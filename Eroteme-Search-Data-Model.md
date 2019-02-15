@@ -4,6 +4,7 @@ question: string,
 answers:[
 	  {
 	   answer:string,
+           accepted:boolean,
 	   comments:[
 		     {
 			comment:string,
