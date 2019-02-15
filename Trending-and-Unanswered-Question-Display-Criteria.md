@@ -7,7 +7,7 @@
 4. Domain :: User specific domain (empty string if no domain, for guest user)
 
 
-**Unanswered Question Criteria => **
+**Unanswered Question Criteria =>**
 
 
 1. Most Recent asked and is unanswered 
