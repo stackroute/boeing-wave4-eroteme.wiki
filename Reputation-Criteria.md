@@ -6,6 +6,9 @@
 * Your answer awarded with bounty : +full bounty points
 
 
+
+
+
 **You lose reputation ::**
 
 * Your question is downvoted : -2
