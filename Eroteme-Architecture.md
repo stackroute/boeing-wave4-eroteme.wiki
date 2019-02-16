@@ -1,1 +1,1 @@
-![Architecture](https://github.com/amit-s-k/html-demo/blob/master/Eroteme_pre_final%20(3).png?raw=true)
+![Architecture](https://github.com/amit-s-k/html-demo/blob/master/Eroteme_Final.png?raw=true)
