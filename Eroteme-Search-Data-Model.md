@@ -1,6 +1,11 @@
 ```
 Question{
 question: string,
+topic:string,
+description:string,
+upvotes:integer,
+timestamp:long,
+downvote:integer,
 answers:[
 	  {
 	   answer:string,
@@ -40,10 +45,7 @@ answers:[
 
 			}
 			],
-upvotes:integer
-timestamp:long
-downvote:integer,
-description:string
+
 comments:[
 	  {
 	   comment:string,
