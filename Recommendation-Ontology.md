@@ -1,1 +1,1 @@
-![Recommendation Ontology](https://github.com/amit-s-k/html-demo/blob/master/Recommendation_ontology.png?raw=true)
+![Recommendation Ontology](https://github.com/Sunidhipd/Recommendation-Ontology)
