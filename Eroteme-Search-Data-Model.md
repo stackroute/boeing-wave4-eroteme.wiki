@@ -1,7 +1,10 @@
+
 ```
-Question{
-question: string,
+Topic{
 topic:string,
+Question:[
+{
+question: string,
 description:string,
 upvotes:integer,
 timestamp:long,
