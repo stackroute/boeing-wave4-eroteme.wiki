@@ -1,1 +1,1 @@
-![Recommendation Ontology](https://github.com/Sunidhipd/Recommendation-Ontology)
+![Recommendation Ontology](https://github.com/Sunidhipd/Recommendation-Ontology/blob/master/Recommendation_ontology.png?raw=true)
