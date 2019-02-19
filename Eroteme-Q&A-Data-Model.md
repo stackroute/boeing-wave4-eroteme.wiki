@@ -1,15 +1,62 @@
 ```
 Question{
 question: string,
+description:string,
+topics:list<string>,
+upvotes:integer
+timestamp:long
+downvote:integer,
+user:{
+     firstname:string,
+     emailaddress:string,
+     imageurl:string
+     },
+comments:[
+	  {
+	   comment:string,
+	   timestamp:long,
+	   likes:integer,
+           user:{
+                 firstname:string,
+                 emailaddress:string,
+                 imageurl:string
+                },
+	   replies:[
+		    {
+		    reply:string,
+		    likes:integer,
+		    timestamp:long,
+                    user:{
+                          firstname:string,
+                          emailaddress:string,
+                          imageurl:string
+                         },
+		     }
+		   ],
+	  }
+	],
 answers:[
 	  {
 	   answer:string,
            accepted:boolean,
+	   upvotes:integer,
+	   views:integer,
+	   timestamp:long,
+           user:{
+                firstname:string,
+                emailaddress:string,
+                imageurl:string
+                }
 	   comments:[
 		     {
 			comment:string,
 			timestamp:long,
 			likes:integer,
+                        user:{
+                             firstname:string,
+                             emailaddress:string,
+                             imageurl:string
+                             }
 			replies:[
 				 {
 				   reply:string,
@@ -22,46 +69,12 @@ answers:[
                                         }
 				 }
 				],
-                        user:{
-                             firstname:string,
-                             emailaddress:string,
-                             imageurl:string
-                             }
 		     }
 		    ],
-	   upvotes:integer,
-	   views:integer,
-	   timestamp:long,
-           user:{
-                firstname:string,
-                emailaddress:string,
-                imageurl:string
-                }
-
-			}
-			],
-upvotes:integer
-timestamp:long
-downvote:integer,
-description:string
-comments:[
-	  {
-	   comment:string,
-	   timestamp:long,
-	   likes:integer,
-	   replies:[
-		    {
-		    reply:string,
-		    likes:integer,
-		    timestamp:long
-		    }
-		   ],
 	  }
 	],
-user:{
-     firstname:string,
-     emailaddress:string,
-     imageurl:string
-     }
 }
 ```
+***
+
+***
