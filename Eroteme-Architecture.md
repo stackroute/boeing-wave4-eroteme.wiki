@@ -1,1 +1,1 @@
-![Architecture](https://github.com/amit-s-k/html-demo/blob/master/Grand_Finale.png?raw=true)
+![Architecture](https://github.com/amit-s-k/html-demo/blob/master/Grand_Finale%20(1).png?raw=true)
