@@ -1,5 +1,6 @@
 ```
 Question{
+questionId: integer,
 question: string,
 description:string,
 topics:list<string>,
