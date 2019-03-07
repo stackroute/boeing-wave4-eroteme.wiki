@@ -15,3 +15,4 @@
 
 1. Answer ID (for CRUD Deletion operation)
 2. Answer String
+3. Accepted Boolean
