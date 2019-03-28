@@ -1,1 +1,1 @@
-![](https://github.com/Sunidhipd/demo/blob/master/MAIN.png?raw=true)
+![](https://github.com/amit-s-k/html-demo/blob/master/architecture.jpg.png?raw=true)
